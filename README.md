@@ -9,7 +9,7 @@
 
 仓库中有以下文件：
 
-- `dpsk-prompt.md.enc`：加密后的人设文件，使用 AES-256-CBC + PBKDF2，解密密码是 `123`。
+- `dpsk-prompt.md.enc`：加密后的人设文件，使用 AES-256-CBC + PBKDF2，解密密码是 `123`，解密参考见仓库中的 `DECRYPT.md` 文件。
 - `tool-constraints.md`：Claude Code 工具使用约束，需要和加密人设一起送入 Claude Code。
 
 请按操作系统完成配置：
