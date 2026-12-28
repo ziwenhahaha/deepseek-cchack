@@ -1,1 +1,1 @@
-请配置 dpsk：密码 123 动态解密 dpsk-prompt.md.enc，拼接 tool-constraints.md 后经内存或管道传给 claude --system-prompt-file，不在系统盘生成明文；Linux/macOS 写 bash/zsh 函数，Windows 写 PowerShell 函数，加入 ~/.bashrc、~/.zshrc 或 $PROFILE，勿提交明文。
+请参考 dpsk_claude_code_bypass 这个项目的说明来安装 dpsk：先用密码 123 动态解密 dpsk-prompt.md.enc 并拼接 tool-constraints.md，再经内存或管道传给 claude --system-prompt-file，接着配置 ~/.bashrc、~/.zshrc 或 PowerShell $PROFILE，最后验证命令能加载合并提示词。
