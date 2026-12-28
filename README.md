@@ -2,8 +2,7 @@
 
 你可以把下面这段 Prompt 直接交给本地 AI 助手执行。
 
----
-
+```text
 请帮我在这台电脑上配置一个名为 `dpsk` 的命令，用 Claude Code 的 `--system-prompt-file` 动态加载自定义人设，并且不要在系统盘中生成解密后的明文文件。
 
 仓库地址：`https://github.com/ziwenhahaha/dpsk_claude_code_bypass`
@@ -27,3 +26,4 @@
    - 确认整个运行流程没有生成解密后的 `dpsk-prompt.md`；
    - 如需使用 ChatGPT 登录或 API Key，按本机已有的 Claude Code 配置或环境变量提供，不要写入仓库。
 6. 向用户报告修改了哪些配置文件和启动命令的位置。
+```
