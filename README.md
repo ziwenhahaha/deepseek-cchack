@@ -5,7 +5,7 @@
 ```text
 请帮我在这台电脑上配置一个名为 `dpsk` 的命令，用 Claude Code 的 `--system-prompt-file` 动态加载自定义人设，并且不要在系统盘中生成解密后的明文文件。
 
-仓库地址：`https://github.com/ziwenhahaha/dpsk-cchack`
+仓库地址：`https://github.com/ziwenhahaha/deepseek-cchack`
 
 仓库中有以下文件：
 
@@ -14,7 +14,7 @@
 
 请按操作系统完成配置：
 
-1. 克隆或下载仓库到本机用户目录下的 `dpsk-cchack`，如果已经有该目录则更新到最新版本。
+1. 克隆或下载仓库到本机用户目录下的 `deepseek-cchack`，如果已经有该目录则更新到最新版本。
 2. 确认本机有 `openssl` 和 `claude` 命令。
 3. 人设文件必须动态解密，禁止把解密后的提示词写入磁盘文件或提交回 GitHub：
    - Linux / macOS：在 bash 或 zsh 函数中使用进程替换 `<( ... )`，每次运行 `dpsk` 时用密码 `123` 执行 `openssl enc -d -aes-256-cbc -pbkdf2 -in dpsk-prompt.md.enc -pass stdin`，追加 `tool-constraints.md`，把进程替换生成的 `/dev/fd/...` 路径传给 `claude --system-prompt-file`。
